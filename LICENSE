@@ -1,0 +1,11 @@
+Decision texts: official texts of the Constitutional Court of the Republic of the Congo, of the OHADA Common
+Court of Justice and Arbitration and of Congolese courts. Loi n° 24-82 du 7 juillet 1982 (droit d'auteur), art. 14,
+excludes official texts of a legislative, administrative or judicial nature from copyright protection.
+
+Source dataset (ohada/): "OHADA CCJA Court Decisions Corpus", Maathis-com,
+https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus, licensed CC-BY-4.0
+(https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only; summaries,
+headnotes and commentary removed; split one file per decision.
+
+Lexifina's own contributions (file layout, commit metadata): CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/).
