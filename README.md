@@ -1,4 +1,4 @@
-# République du Congo : décisions de justice (privé)
+# République du Congo : décisions de justice
 
 Décisions de justice de la République du Congo (Congo-Brazzaville), une par fichier. Un commit par décision, daté à
 midi (Africa/Brazzaville) du jour de la décision ; trailers `Decided`, `Court`, `Source` (et `Source-status` pour les
